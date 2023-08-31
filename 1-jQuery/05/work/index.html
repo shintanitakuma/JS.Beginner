@@ -1,0 +1,110 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="format-detection" content="telephone=no">
+  <title>05 | 1-jQuery</title>
+  <link rel="stylesheet" href="../../00-tools/css/reset.css">
+  <link rel="stylesheet" href="../../00-tools/css/base.css">
+  <link rel="stylesheet" href="css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/slick.css">
+  <link rel="stylesheet" href="css/slick-theme.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script src="js/slick.min.js" defer></script>
+  <script src="js/swiper-bundle.min.js" defer></script>
+</head>
+<body>
+<div class="wrapper">
+  <div class="slider-wrap">
+    <div class="slider-area">
+      <ul class="slider-list clearfix">
+        <li><img src="img/1.jpg" alt=""></li>
+        <li><img src="img/2.jpg" alt=""></li>
+        <li><img src="img/3.jpg" alt=""></li>
+        <li><img src="img/4.jpg" alt=""></li>
+      </ul>
+      <button type="button" class="slider-ctrl-btn prev" data-ctrl="prev"></button>
+      <button type="button" class="slider-ctrl-btn next" data-ctrl="next"></button>
+    </div>
+  </div>
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="img/1.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="img/2.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="img/3.jpg" alt=""></div>
+    </div>
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-scrollbar"></div>
+  </div>
+  <div class="slick">
+    <ul class="slick-wrapper">
+       <li><img src="img/1.jpg" alt=""></li>
+       <li><img src="img/2.jpg" alt=""></li>
+       <li><img src="img/3.jpg" alt=""></li>
+     </ul>
+  </div>
+</div>
+<script defer>
+  /*
+   * 今回やるのはスライドショーです。
+   *
+   * 全部で3つあるので、それぞれ実装要件をよくみてください。
+   * jQyeryには、便利な機能群がプラグインという形式で、提供されているものがたくさんあります。
+   * よく実務で使う、スライドショー用のプラグイン２種と、プラグインが使えない環境での作業を想定した、jQueryの処理のみでの実装をそれぞれやってもらいます。
+   * 「プラグインによる実装ができない」ことも、「プラグインでの実装だけできる」でもよろしく無いので、状況に応じて対応できるようになりましょう。
+   *
+   * 今回の課題で使うプラグイン以外でも、いろいろな機能毎に大量に存在しているので、導入フローやカスタマイズ方法、その他調べる時のコツなども習得しましょう。
+   *
+   */
+
+  /*
+   * ①プラグインを使用せずに実装
+   *
+   * まずは、基本からです。
+   * answerの挙動通りに実装してください。
+   *
+   * .animateを使い、slider-listのleftを-方向にすることでアニメーションを実現している
+   * 右方向は .next を押すと移動し、左方向は .prev を押すと移動する。
+   * また右端にいる状態で .next を押すと最初の位置に戻り、
+   * 左端にいる状態で .prev を押すと最後の位置に移動する。
+   * data属性にprev,nextを記述しているのでこちらを取得すると楽です。
+   * アニメーションは配列を用いてそれぞれのポジションを記憶させ、添字を用いてそのポジションに移動させるようにするととても楽です。
+   *
+   * .width() 要素の幅を取得します。
+   * .length 要素の個数を取得します。
+   *
+   */
+
+  /*
+   * ②swiperを使用して実装
+   *
+   * swiperというプラグインを使用してください。
+   *
+   * 【実装要件】
+   * ・端位置からループさせる
+   * ・下部にページネーション（丸）を入れ、クリックでスライドが移動する
+   * ・スライドの移動時間を0.6秒に設定する
+   * ・左右のナビ矢印、及びページネーションの色を白（#fff）にする
+   *
+   */
+
+  /*
+   * ②slickを使用して実装
+   *
+   * slickというプラグインを使用してください。
+   *
+   * 【実装要件】
+   * ・端位置からループさせる
+   * ・SP表示（ブレークポイント）時、左右の矢印を非表示にする
+   * ・さらに640pxになった時、ドットのページネーションも非表示にする
+   * ・下部にページネーション（丸）を入れ、クリックでスライドが移動する
+   *
+   */
+
+</script>
+</body>
+</html>

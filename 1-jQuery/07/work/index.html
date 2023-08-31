@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="format-detection" content="telephone=no">
+  <title>07 | 1-jQuery</title>
+  <link rel="stylesheet" href="../../00-tools/css/reset.css">
+  <link rel="stylesheet" href="../../00-tools/css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<ul class="lists clearfix"></ul>
+<script defer>
+  /*
+   * 今回やるのは神経衰弱です。
+   * 今までの課題と違い、Javascriptのロジックを書いていきます。
+   *
+   * まずゲームの流れを説明します。
+   *
+   * ①: 16枚のリストの中から "?" と書かれたものをひとつクリックする
+   * ②: その要素に書かれている "?" が "6" などの数字に変わる
+   * ③: もうひとつ"?"と書かれたものをクリックする
+   * ④: その要素に書かれている "?" が "6" などの数字に変わる
+   * ⑤: ②と④で表示された数字が一致している場合は、開いた数字はそのままで①に戻る。一致していない場合は1秒後に数字が "?" に戻り①にもどる。
+   * ⑥: 全ての要素が開かれたときにアラートで "Game Over"
+   *
+   * 以上が全体の流れです。
+   *
+   * ここからはプログラムの説明です。
+   * まず最初にやらなければいけないことは、16枚のリストを表示するです。
+   * ただ単純な配列であればfor文を用いれば、簡単につくることが出来ますが、今回作るのは "1~8までの数字を2つずつ" かつ "ランダム" にしないといけません。
+   * 配列さえ出来上がってしまえば、for文を使って <li> を変数に文字列でくっつけてあげましょう。 <li> 自体の中身は "?" にし、data属性に先ほど作った配列の値を入れてあげると今後楽になるかと思います。
+   *
+   * 次はクリックイベントについて説明します。
+   * クリックした要素を保持する際は、変数に格納しましょう。
+   * こうすることで比較が簡単になります。
+   *
+   * 過去の課題で学んだことや、指摘された内容等を総動員して、取り掛かってください。
+   *
+   */
+</script>
+</body>
+</html>
